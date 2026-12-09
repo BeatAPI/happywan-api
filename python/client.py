@@ -28,7 +28,7 @@ def _headers(api_key: str, idempotency: bool = False) -> Dict[str, str]:
 def create_task(payload: Dict[str, Any], api_key: str | None = None) -> Dict[str, Any]:
     key = (api_key or os.environ.get("BEATAPI_API_KEY", "")).strip()
     if not key:
-        raise RuntimeError("Set BEATAPI_API_KEY from https://beatapi.io/dashboard/api-keys")
+        raise RuntimeError("Set BEATAPI_API_KEY from https://beatapi.io/dashboard/apikeys")
     req = urllib.request.Request(
         f"{BASE_URL}{ENDPOINT}",
         data=json.dumps(payload).encode("utf-8"),

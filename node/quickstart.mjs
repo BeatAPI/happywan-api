@@ -5,7 +5,7 @@ const MODEL = process.env.BEATAPI_MODEL || "happywan";
 const API_KEY = process.env.BEATAPI_API_KEY;
 
 if (!API_KEY) {
-  console.error('Set BEATAPI_API_KEY from https://beatapi.io/dashboard/api-keys');
+  console.error('Set BEATAPI_API_KEY from https://beatapi.io/dashboard/apikeys');
   process.exit(1);
 }
 
