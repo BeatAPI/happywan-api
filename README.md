@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="HappyWan / Black Falcon API Starter Kit by BeatAPI" width="100%" />
+  <a href="https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=happywan-api">
+    <img src="assets/banner.svg" alt="HappyWan / Black Falcon API Starter Kit by BeatAPI" width="100%" />
+  </a>
 </p>
 
 # HappyWan / Black Falcon API — Python, Node.js, TypeScript & cURL Client (by BeatAPI)
@@ -10,12 +12,18 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-22c55e?style=flat-square)](https://github.com/BeatAPI/happywan-api)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
+**[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=happywan-api) · [200+ Prompts Gallery (Web)](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=happywan-api) · [Prompt Gallery (GitHub)](https://github.com/BeatAPI/awesome-happywan-prompts) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)**
+
+[![HappyWan API Pricing Compared: $6.35 vs $9.00 for 45s 1080p](https://img.youtube.com/vi/Qnx6AUbfR9Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=Qnx6AUbfR9Y)
+
+**Watch & Listen:** [YouTube Video](https://www.youtube.com/watch?v=Qnx6AUbfR9Y) · [Listen on Spotify (EP03)](https://open.spotify.com/episode/2kii9XG2Zqzkv6Bv00CXoa) · [200+ Live Prompts Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=happywan-api)
 
 Zero-dependency **Python 3**, **Node.js 20+**, and **cURL** starter kit plus a local USD cost estimator for calling **HappyWan / Black Falcon** (`happywan`) through BeatAPI's unified REST gateway (`POST https://api.beatapi.io/v1/videos/tasks`).
 
-- **Live Model Page & Playground:** [beatapi.io/happywan-api](https://beatapi.io/happywan-api)
-- **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
-- **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
+- **Live Model Page & Playground:** [beatapi.io/happywan-api](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=happywan-api)
+- **200+ Real HappyWan Prompts & 45s Examples:** [beatapi.io/happywan-prompts](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=happywan-api) · [BeatAPI/awesome-happywan-prompts](https://github.com/BeatAPI/awesome-happywan-prompts)
+- **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models?utm_source=github&utm_medium=readme&utm_campaign=happywan-api)
+- **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=happywan-api)
 
 ## Architecture
 
