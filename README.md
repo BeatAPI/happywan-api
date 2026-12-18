@@ -10,6 +10,7 @@
 [![Release](https://img.shields.io/github/v/release/BeatAPI/happywan-api?style=flat-square&color=1258ff)](https://github.com/BeatAPI/happywan-api/releases)
 [![Powered by BeatAPI](https://img.shields.io/badge/Powered%20by-BeatAPI-1258ff?style=flat-square)](https://beatapi.io/happywan-api)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-22c55e?style=flat-square)](https://github.com/BeatAPI/happywan-api)
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=happywan-api) · [200+ Prompts Gallery (Web)](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=happywan-api) · [Prompt Gallery (GitHub)](https://github.com/BeatAPI/awesome-happywan-prompts) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)**
@@ -224,6 +225,12 @@ bash -n curl/examples.sh
 - **ComfyUI Custom Nodes:** [BeatAPI/happywan-comfyui](https://github.com/BeatAPI/happywan-comfyui)
 - **n8n Community Node:** [BeatAPI/n8n-nodes-happywan](https://github.com/BeatAPI/n8n-nodes-happywan)
 - **BeatAPI CLI & Agent Skill:** [BeatAPI/beatapi-cli](https://github.com/BeatAPI/beatapi-cli) · [BeatAPI/beatapi-skill](https://github.com/BeatAPI/beatapi-skill)
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)
+
+- **RapidAPI Hub:** [HappyWan API on RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio) — official BeatAPI access channel on RapidAPI Hub
 
 ## License
 
