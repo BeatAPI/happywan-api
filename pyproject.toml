@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-happywan"
+version = "0.1.0"
+description = "HappyWan API Python client via BeatAPI for AI video generation with one BEATAPI_API_KEY."
+readme = "PYPI_README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "BeatAPI", email = "eric@beatapi.io" }]
+keywords = [
+    "beatapi",
+    "happywan",
+    "happywan-api",
+    "video-generation",
+    "ai-video-api",
+    "text-to-video",
+    "python-client",
+    "generative-video",
+    "api-wrapper",
+]
+
+[project.urls]
+Homepage = "https://beatapi.io/happywan-api"
+Pricing = "https://beatapi.io/pricing"
+Documentation = "https://beatapi.io/docs/api-reference/video-api/happywan"
+"Prompt Gallery" = "https://beatapi.io/happywan-prompts"
+Repository = "https://github.com/BeatAPI/happywan-api"
+Issues = "https://github.com/BeatAPI/happywan-api/issues"
+
+[project.scripts]
+beatapi-happywan = "beatapi_happywan.cli:main"
+
+[tool.setuptools]
+packages = ["beatapi_happywan"]
+package-dir = { beatapi_happywan = "python" }
