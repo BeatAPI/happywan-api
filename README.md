@@ -23,7 +23,7 @@ Zero-dependency **Python 3**, **Node.js 20+**, and **cURL** starter kit plus a l
 
 - **Live Model Page & Playground:** [beatapi.io/happywan-api](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=happywan-api)
 - **200+ Real HappyWan Prompts & 45s Examples:** [beatapi.io/happywan-prompts](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=happywan-api) · [BeatAPI/awesome-happywan-prompts](https://github.com/BeatAPI/awesome-happywan-prompts)
-- **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models?utm_source=github&utm_medium=referral&utm_campaign=happywan-api)
+- **All BeatAPI Models:** [beatapi.io/model](https://beatapi.io/model?utm_source=github&utm_medium=referral&utm_campaign=happywan-api)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=referral&utm_campaign=happywan-api)
 
 ## Architecture
